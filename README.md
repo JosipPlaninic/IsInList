@@ -1,0 +1,1 @@
+Source code for https://richardcocks.github.io/2025-08-09-PerformancePitfalls.html
